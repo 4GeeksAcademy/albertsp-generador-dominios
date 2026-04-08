@@ -1,11 +1,23 @@
 import "bootstrap";
 import "./style.css";
 
+  let pronounArray = ['the', 'our','my'];
+  let adjArray = ['great', 'big','small'];
+  let nounArray = ['jogger', 'racoon'];
+  let extArray = ['.com','.es','.io'];
 
-import "./assets/img/rigo-baby.jpg";
-import "./assets/img/4geeks.ico";
 
 window.onload = function() {
-  //write your code here
-  console.log("Hello Rigo from the console!");
+  for (let pron of pronounArray){
+    for(let adj of adjArray){
+      for(let noun of nounArray){
+        for(let ext of extArray){
+          domain = `${pron}${adj}${noun}${ext}`;
+          console.log(domain);
+        }
+      }
+    }
+  }
 };
+
+  
